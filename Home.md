@@ -51,7 +51,7 @@ public function testRoute(Request $request)
 ## To protect the route
 
 ```
-$app->group(['middleware' => 'jwt'], function () use ($app) {
+$router->group(['middleware' => 'jwt'], function () use ($app) {
 	$app->get('testRoute', 'Controller@testRoute');
 });
 ```
