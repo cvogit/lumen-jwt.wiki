@@ -29,12 +29,6 @@ $claims = array("example" => "An item");
 $this->jwt->create(NULL, $claims);
 ```
 
-To create a token with public claims, create the claims in an array and pass it in as the second parameter. The first parameter can be NULL.
-```
-$claims = array("example" => "An item");
-$this->jwt->create(NULL, $claims);
-```
-
 To decode a token:
 ```
 $this->jwt->decode($token);
